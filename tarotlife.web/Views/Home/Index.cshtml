@@ -1,0 +1,124 @@
+@model HomePageViewModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<header class="header">
+    <div class="container header-content">
+        <a class="brand" href="#top">tarotlife</a>
+        <nav class="nav">
+            @foreach (var item in Model.HeaderNavigation)
+            {
+                <a href="@item.Url">@item.Label</a>
+            }
+        </nav>
+        <a class="button button-small" href="#consultations">Start now</a>
+    </div>
+</header>
+
+<main>
+    <section class="hero section">
+        <div class="container hero-grid">
+            <div>
+                <p class="eyebrow">@Model.Hero.Eyebrow</p>
+                <h1>@Model.Hero.Heading</h1>
+                <p class="lead">@Model.Hero.Description</p>
+                <div class="hero-actions">
+                    <a class="button" href="@Model.Hero.PrimaryActionUrl">@Model.Hero.PrimaryActionLabel</a>
+                    <a class="button button-secondary" href="@Model.Hero.SecondaryActionUrl">@Model.Hero.SecondaryActionLabel</a>
+                </div>
+            </div>
+            <div class="hero-card">
+                <h2>Trusted consultation platform</h2>
+                <ul>
+                    <li>Verified advisors</li>
+                    <li>Secure online booking</li>
+                    <li>Flexible session options</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="consultations" class="section section-alt">
+        <div class="container">
+            <h2>Popular consultation formats</h2>
+            <div class="cards">
+                @foreach (var card in Model.ServiceCards)
+                {
+                    <article class="card">
+                        <h3>@card.Title</h3>
+                        <p>@card.Description</p>
+                        <div class="meta">
+                            <span>@card.SessionLength</span>
+                            <strong>@card.PriceLabel</strong>
+                        </div>
+                    </article>
+                }
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="section">
+        <div class="container">
+            <h2>How it works</h2>
+            <div class="steps">
+                @foreach (var step in Model.ProcessSteps)
+                {
+                    <article class="step">
+                        <span>@step.StepNumber</span>
+                        <h3>@step.Title</h3>
+                        <p>@step.Description</p>
+                    </article>
+                }
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section section-alt">
+        <div class="container">
+            <h2>What clients say</h2>
+            <div class="cards testimonials">
+                @foreach (var testimonial in Model.Testimonials)
+                {
+                    <article class="card">
+                        <blockquote>“@testimonial.Quote”</blockquote>
+                        <p class="name">— @testimonial.Name</p>
+                    </article>
+                }
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section">
+        <div class="container">
+            <h2>Frequently asked questions</h2>
+            <div class="faq">
+                @foreach (var faq in Model.FaqItems)
+                {
+                    <details>
+                        <summary>@faq.Question</summary>
+                        <p>@faq.Answer</p>
+                    </details>
+                }
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer id="contact" class="footer">
+    <div class="container footer-grid">
+        <div>
+            <h2>tarotlife</h2>
+            <p>Online guidance consultations with clarity-first experts.</p>
+        </div>
+        <div>
+            <h3>Quick links</h3>
+            <ul>
+                @foreach (var item in Model.FooterLinks)
+                {
+                    <li><a href="@item.Url">@item.Label</a></li>
+                }
+            </ul>
+        </div>
+    </div>
+</footer>
