@@ -1,0 +1,22 @@
+@model WorkflowAuditViewModel
+
+<section class="section section-alt" id="workflow">
+    <div class="container">
+        <h2>Workflow completion log</h2>
+        <p>Implementation sequence: analyze design grid, detect pages, inspect homepage, map sections, confirm naming.</p>
+
+        <div class="workflow-links">
+            <a href="@Model.DesignReference" target="_blank" rel="noopener noreferrer">Design grid</a>
+            <a href="@Model.FlowReference" target="_blank" rel="noopener noreferrer">Flow map</a>
+            <a href="@Model.ExampleReference" target="_blank" rel="noopener noreferrer">Example page</a>
+        </div>
+
+        <h3>Detected pages</h3>
+        <div class="page-list">
+            @foreach (var page in Model.DetectedPages)
+            {
+                <a class="page-chip" href="@page.Url" target="_blank" rel="noopener noreferrer">@page.Label</a>
+            }
+        </div>
+    </div>
+</section>

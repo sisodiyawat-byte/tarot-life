@@ -1,0 +1,24 @@
+@model IReadOnlyList<FeatureCardViewModel>
+
+<section class="section" id="why">
+    <div class="container">
+        <h2>WHY TAROT LIFE?</h2>
+        <div class="cards cards-why">
+            @foreach (var card in Model)
+            {
+                <article class="card feature">
+                    <h3>@card.Title</h3>
+                    <p>@card.Description</p>
+                </article>
+            }
+        </div>
+
+        <section id="platform-guide" class="platform-copy">
+            <h3>Online Tarot Reading Platform</h3>
+            <p>
+                Tarot readings provide direction when you need clarity for relationships, career choices, and life transitions.
+                The platform is designed for convenience, privacy, and reliable expert access.
+            </p>
+        </section>
+    </div>
+</section>

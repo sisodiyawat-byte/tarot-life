@@ -1,0 +1,15 @@
+@model tarotlife.web.Models.ErrorViewModel
+@{
+    ViewData["Title"] = "Error";
+}
+
+<section class="section">
+    <div class="container">
+        <h1>Unexpected issue</h1>
+        <p>An unexpected issue occurred while processing your request.</p>
+        @if (Model.ShowRequestId)
+        {
+            <p><strong>Request ID:</strong> <code>@Model.RequestId</code></p>
+        }
+    </div>
+</section>
