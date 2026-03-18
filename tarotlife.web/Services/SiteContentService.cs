@@ -8,112 +8,135 @@ public sealed class SiteContentService
     {
         return new HomePageViewModel
         {
+            WorkflowAudit = new WorkflowAuditViewModel
+            {
+                DesignReference = "https://xd.adobe.com/view/0a2c5701-b2c0-4fb5-9581-ac480aaac8dd-5f7f/grid",
+                FlowReference = "https://xd.adobe.com/view/0a2c5701-b2c0-4fb5-9581-ac480aaac8dd-5f7f/flow/",
+                ExampleReference = "https://xd.adobe.com/view/0a2c5701-b2c0-4fb5-9581-ac480aaac8dd-5f7f/",
+                DetectedPages =
+                [
+                    new DetectedPageViewModel { Label = "Chat With Experts", Url = "https://www.yourtarotlife.com/tarot-readers/" },
+                    new DetectedPageViewModel { Label = "Daily Horoscope", Url = "https://www.yourtarotlife.com/horoscope/daily-horoscope/" },
+                    new DetectedPageViewModel { Label = "Free Tarot Reading", Url = "https://www.yourtarotlife.com/tarot-reading/" },
+                    new DetectedPageViewModel { Label = "Birth Chart", Url = "https://www.yourtarotlife.com/birth-chart/" },
+                    new DetectedPageViewModel { Label = "Love Compatibility", Url = "https://www.yourtarotlife.com/love-compatibility/" },
+                    new DetectedPageViewModel { Label = "Timeline", Url = "https://www.yourtarotlife.com/timeline/" },
+                    new DetectedPageViewModel { Label = "Blog", Url = "https://www.yourtarotlife.com/blog/" },
+                    new DetectedPageViewModel { Label = "About Us", Url = "https://www.yourtarotlife.com/about-us/" },
+                    new DetectedPageViewModel { Label = "Contact Us", Url = "https://www.yourtarotlife.com/contact-us/" },
+                    new DetectedPageViewModel { Label = "FAQs", Url = "https://www.yourtarotlife.com/faqs/" }
+                ]
+            },
             HeaderNavigation =
             [
-                new NavItemViewModel { Label = "Home", Url = "#top" },
-                new NavItemViewModel { Label = "Consultations", Url = "#consultations" },
-                new NavItemViewModel { Label = "How It Works", Url = "#process" },
-                new NavItemViewModel { Label = "Testimonials", Url = "#testimonials" },
-                new NavItemViewModel { Label = "FAQ", Url = "#faq" },
-                new NavItemViewModel { Label = "Contact", Url = "#contact" }
+                new NavItemViewModel { Label = "Experts", Url = "#experts" },
+                new NavItemViewModel { Label = "Client Stories", Url = "#stories" },
+                new NavItemViewModel { Label = "Platform Guide", Url = "#platform-guide" },
+                new NavItemViewModel { Label = "Why Tarot Life", Url = "#why" },
+                new NavItemViewModel { Label = "Footer Links", Url = "#links" }
             ],
             Hero = new HeroSectionViewModel
             {
-                Eyebrow = "Personalized guidance online",
-                Heading = "Clarity-focused consultation sessions designed around your questions.",
-                Description = "Book trusted card and life-guidance sessions with experienced advisors. Flexible timing, private calls, and practical takeaways.",
-                PrimaryActionLabel = "Book a session",
-                PrimaryActionUrl = "#consultations",
-                SecondaryActionLabel = "Explore process",
-                SecondaryActionUrl = "#process"
+                Badge = "Tarot reading in just $0.25",
+                Heading = "Start your reading with top tarot experts.",
+                SubHeading = "Connect through chat or call and receive practical, clarity-first guidance for love, career, and personal growth.",
+                PrimaryActionLabel = "Start now",
+                PrimaryActionUrl = "https://www.yourtarotlife.com/tarot-readers/",
+                SecondaryActionLabel = "View detected pages",
+                SecondaryActionUrl = "#workflow"
             },
-            ServiceCards =
+            Experts =
             [
-                new ServiceCardViewModel
+                new ExpertCardViewModel { Name = "Aady R", Reviews = "155 reviews", PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/expert/thumb/32b1890c-b532-4aaf-9203-32fad620ef8c.png" },
+                new ExpertCardViewModel { Name = "Shanu K", Reviews = "364 reviews", PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/expert/thumb/e2afcb28-3b3e-4a46-95e7-dae0cf5a2798.png" },
+                new ExpertCardViewModel { Name = "Nahida", Reviews = "1217 reviews", PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/expert/thumb/ea7448ed-9238-4ee0-ab5e-2dc852f57349.png" },
+                new ExpertCardViewModel { Name = "Tarot Mansi", Reviews = "6130 reviews", PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/expert/thumb/217dda00-d546-47e9-881e-7346ebceebde.png" },
+                new ExpertCardViewModel { Name = "Delia Rose", Reviews = "1212 reviews", PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/expert/thumb/9872ff11-22c5-409b-a635-0f1e34d9dc9e.png" },
+                new ExpertCardViewModel { Name = "Love Expert", Reviews = "1212 reviews", PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/expert/thumb/6abb9122-38d6-4aa2-8b8d-06ef628a8fe8.png" },
+                new ExpertCardViewModel { Name = "Tarot Renato", Reviews = "1212 reviews", PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/expert/thumb/dd8060e3-a7d2-4f19-aaac-ddeddaf42cad.png" },
+                new ExpertCardViewModel { Name = "Tarot Shree", Reviews = "16507 reviews", PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/expert/thumb/c5474483-236d-4338-8c6d-6ca9e5d69ff6.png" },
+                new ExpertCardViewModel { Name = "Kira", Reviews = "101 reviews", PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/expert/thumb/0f5e476d-4004-4e5d-b31d-25f12e917bcb.png" }
+            ],
+            Stories =
+            [
+                new StoryCardViewModel
                 {
-                    Title = "Quick clarity consultation",
-                    Description = "A focused session for one main topic with concise guidance and next-step recommendations.",
-                    SessionLength = "15 Minutes",
-                    PriceLabel = "From $19"
+                    Name = "Arjun Gupta",
+                    Quote = "I was confused after a sudden breakup and needed immediate clarity. The guidance gave me structure and calmness.",
+                    PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/hor/testimonials/videothumb/arjun_gupta.png"
                 },
-                new ServiceCardViewModel
+                new StoryCardViewModel
                 {
-                    Title = "In-depth life consultation",
-                    Description = "A complete session that reviews multiple areas such as relationships, career, and personal growth.",
-                    SessionLength = "30 Minutes",
-                    PriceLabel = "From $35"
+                    Name = "Anika Patel",
+                    Quote = "The session helped me recognize patterns in my relationship and make practical decisions with confidence.",
+                    PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/hor/testimonials/videothumb/anika_patel.png"
                 },
-                new ServiceCardViewModel
+                new StoryCardViewModel
                 {
-                    Title = "Priority expert session",
-                    Description = "A premium consultation with expanded time for deeper discussion and actionable guidance.",
-                    SessionLength = "45 Minutes",
-                    PriceLabel = "From $59"
+                    Name = "Isabella Green",
+                    Quote = "Clear, direct answers and no unnecessary upsell. I appreciated the honesty and pace of the consultation.",
+                    PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/hor/testimonials/pic/isabellagreen.png"
+                },
+                new StoryCardViewModel
+                {
+                    Name = "Andrew Wright",
+                    Quote = "Useful insights for my current decisions. The platform experience was smooth from booking to completion.",
+                    PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/hor/testimonials/pic/andrewwright.png"
+                },
+                new StoryCardViewModel
+                {
+                    Name = "Christopher Taylor",
+                    Quote = "The reading felt accurate and gave me clear next steps. I now return whenever I need perspective.",
+                    PortraitUrl = "https://cdntl.yourtarotlife.com/tarotlife/hor/testimonials/pic/christopher_taylor.png"
                 }
             ],
-            ProcessSteps =
+            WhyChooseCards =
             [
-                new ProcessStepViewModel
+                new FeatureCardViewModel
                 {
-                    StepNumber = "01",
-                    Title = "Choose your advisor",
-                    Description = "Review profiles and pick the specialist style that fits your needs."
+                    Title = "Verified experts",
+                    Description = "Profiles are curated to maintain consistency, trust, and service quality."
                 },
-                new ProcessStepViewModel
+                new FeatureCardViewModel
                 {
-                    StepNumber = "02",
-                    Title = "Select your session",
-                    Description = "Pick a consultation format and a convenient time slot."
+                    Title = "Multiple consultation modes",
+                    Description = "Book a chat, call, or scheduled session based on your preference."
                 },
-                new ProcessStepViewModel
+                new FeatureCardViewModel
                 {
-                    StepNumber = "03",
-                    Title = "Join and receive guidance",
-                    Description = "Attend your online session and leave with practical clarity."
+                    Title = "Privacy-first experience",
+                    Description = "Personal details remain protected so you can focus on guidance with confidence."
                 }
             ],
-            Testimonials =
+            FooterColumns =
             [
-                new TestimonialViewModel
+                new FooterColumnViewModel
                 {
-                    Name = "Nina P.",
-                    Quote = "The consultation was warm, direct, and incredibly useful for my next career move."
+                    Heading = "Policy",
+                    Links =
+                    [
+                        new FooterLinkViewModel { Label = "Privacy Policy", Url = "https://www.yourtarotlife.com/privacy-policy/" },
+                        new FooterLinkViewModel { Label = "Terms Of Use", Url = "https://www.yourtarotlife.com/terms-conditions/" },
+                        new FooterLinkViewModel { Label = "Refund & Cancellation", Url = "https://www.yourtarotlife.com/refund-policy/" },
+                        new FooterLinkViewModel { Label = "Disclaimer", Url = "https://www.yourtarotlife.com/disclaimer/" },
+                        new FooterLinkViewModel { Label = "Cookie Policy", Url = "https://www.yourtarotlife.com/cookie-policy/" },
+                        new FooterLinkViewModel { Label = "EULA", Url = "https://www.yourtarotlife.com/eula/" }
+                    ]
                 },
-                new TestimonialViewModel
+                new FooterColumnViewModel
                 {
-                    Name = "Karan S.",
-                    Quote = "I appreciated how clear the expert was. The session helped me make a confident decision."
-                },
-                new TestimonialViewModel
-                {
-                    Name = "Emma L.",
-                    Quote = "Simple booking, professional advisor, and very practical recommendations."
+                    Heading = "Useful Links",
+                    Links =
+                    [
+                        new FooterLinkViewModel { Label = "Tarot", Url = "https://www.yourtarotlife.com/tarot-reading/" },
+                        new FooterLinkViewModel { Label = "About Us", Url = "https://www.yourtarotlife.com/about-us/" },
+                        new FooterLinkViewModel { Label = "Contact Us", Url = "https://www.yourtarotlife.com/contact-us/" },
+                        new FooterLinkViewModel { Label = "Blog", Url = "https://www.yourtarotlife.com/blog/" },
+                        new FooterLinkViewModel { Label = "FAQs", Url = "https://www.yourtarotlife.com/faqs/" },
+                        new FooterLinkViewModel { Label = "Expert Registration", Url = "https://registration.yourtarotlife.com/" },
+                        new FooterLinkViewModel { Label = "Expert Login", Url = "https://expert.yourtarotlife.com/" }
+                    ]
                 }
-            ],
-            FaqItems =
-            [
-                new FaqItemViewModel
-                {
-                    Question = "How do online consultations work?",
-                    Answer = "After booking, you receive session details and join through the selected channel at the scheduled time."
-                },
-                new FaqItemViewModel
-                {
-                    Question = "Can I choose a specific expert?",
-                    Answer = "Yes. You can browse available advisors and book with the one that matches your preferences."
-                },
-                new FaqItemViewModel
-                {
-                    Question = "Are sessions private?",
-                    Answer = "Yes. Your consultation details remain private and are used only for the service experience."
-                }
-            ],
-            FooterLinks =
-            [
-                new FooterLinkViewModel { Label = "Privacy Policy", Url = "#" },
-                new FooterLinkViewModel { Label = "Terms & Conditions", Url = "#" },
-                new FooterLinkViewModel { Label = "Refund Policy", Url = "#" },
-                new FooterLinkViewModel { Label = "Contact Support", Url = "#contact" }
             ]
         };
     }

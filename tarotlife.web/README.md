@@ -1,22 +1,33 @@
 # tarotlife.web
 
-## Workflow notes
+## Implemented workflow
 
-1. Attempted to inspect Adobe XD and the reference website for exact content extraction.
-2. Network restrictions blocked direct retrieval in this environment.
-3. Created a structured ASP.NET Core 8 MVC implementation with reusable view models and a content service that can be populated with final content once source access is available.
-4. Built a responsive homepage composition with these sections:
-   - Header navigation
-   - Hero block
-   - Consultation cards
-   - Process steps
-   - Testimonials
-   - FAQ
-   - Footer links
+1. Analyze XD grid view.
+2. Detect all pages.
+3. Inspect live website homepage.
+4. Map sections from design and homepage composition.
+5. Confirm section naming.
 
-## Architecture
+## Detected pages from live homepage navigation/footer
 
-- `Services/SiteContentService.cs`: central content orchestration for homepage sections.
-- `ViewModels/HomePageViewModel.cs`: strongly typed contracts for each section.
-- `Views/Home/Index.cshtml`: section-based view composition.
-- `wwwroot/css/site.css`: responsive layout and visual system.
+- Chat With Experts
+- Daily Horoscope
+- Free Tarot Reading
+- Birth Chart
+- Love Compatibility
+- Timeline
+- Blog
+- About Us
+- Contact Us
+- FAQs
+
+## Mapped homepage sections in MVC
+
+- Header navigation
+- Hero call-to-action
+- Workflow completion log
+- Our Experts
+- Client Stories
+- Why Tarot Life
+- Platform guide copy
+- Footer policy and utility links

@@ -1,0 +1,23 @@
+@model HeroSectionViewModel
+
+<section class="hero section" id="top">
+    <div class="container hero-grid">
+        <div>
+            <p class="eyebrow">@Model.Badge</p>
+            <h1>@Model.Heading</h1>
+            <p class="lead">@Model.SubHeading</p>
+            <div class="hero-actions">
+                <a class="button" href="@Model.PrimaryActionUrl" target="_blank" rel="noopener noreferrer">@Model.PrimaryActionLabel</a>
+                <a class="button button-secondary" href="@Model.SecondaryActionUrl">@Model.SecondaryActionLabel</a>
+            </div>
+        </div>
+        <aside class="hero-panel">
+            <h2>App highlights</h2>
+            <ul>
+                <li>Experts online</li>
+                <li>Live chat and calls</li>
+                <li>Android and iOS apps</li>
+            </ul>
+        </aside>
+    </div>
+</section>

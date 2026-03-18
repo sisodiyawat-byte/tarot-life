@@ -1,0 +1,19 @@
+@model IReadOnlyList<StoryCardViewModel>
+
+<section class="section section-alt" id="stories">
+    <div class="container">
+        <h2>Client Stories</h2>
+        <p>See why users love Tarot Life and how experts guide them toward clarity and peace of mind.</p>
+
+        <div class="cards cards-stories">
+            @foreach (var story in Model)
+            {
+                <article class="card story">
+                    <img src="@story.PortraitUrl" alt="@story.Name" loading="lazy" width="72" height="72" />
+                    <h3>@story.Name</h3>
+                    <blockquote>@story.Quote</blockquote>
+                </article>
+            }
+        </div>
+    </div>
+</section>

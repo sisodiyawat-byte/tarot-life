@@ -1,0 +1,19 @@
+@model IReadOnlyList<ExpertCardViewModel>
+
+<section class="section" id="experts">
+    <div class="container">
+        <h2>OUR EXPERTS</h2>
+        <p>Get in touch with online experts, anytime and anywhere.</p>
+
+        <div class="cards cards-experts">
+            @foreach (var expert in Model)
+            {
+                <article class="card">
+                    <img src="@expert.PortraitUrl" alt="@expert.Name" loading="lazy" width="120" height="120" />
+                    <h3>@expert.Name</h3>
+                    <p>@expert.Reviews</p>
+                </article>
+            }
+        </div>
+    </div>
+</section>
